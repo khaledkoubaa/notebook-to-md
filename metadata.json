@@ -1,0 +1,5 @@
+{
+  "name": "Notebook to Markdown Converter",
+  "description": "An app that takes an uploaded .ipynb file and returns a token-efficient markdown output, cell by cell, structured for a Large Language Model (LLM) to understand.",
+  "requestFramePermissions": []
+}
